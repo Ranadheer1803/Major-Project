@@ -1,0 +1,8 @@
+{
+  "format": "TFLite Ready / ONNX Interchange",
+  "input_tensor": "input_image: [1, 3, 224, 224] float32",
+  "output_tensor": "logits: [1, 4] float32",
+  "quantization_support": "INT8 / FP16 ready",
+  "edge_target": "Raspberry Pi 4 / 5 (Phase 2)",
+  "source_onnx": "models/ovarian_tumor_model.onnx"
+}

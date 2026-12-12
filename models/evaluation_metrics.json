@@ -1,0 +1,64 @@
+{
+  "test_accuracy": 100.0,
+  "mean_latency_ms": 16.51,
+  "p95_latency_ms": 17.58,
+  "classes": [
+    "benign",
+    "early_stage",
+    "extreme_stage",
+    "moderate_stage"
+  ],
+  "confusion_matrix": [
+    [
+      45,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      45,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      45,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      45
+    ]
+  ],
+  "per_class_metrics": {
+    "benign": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 45
+    },
+    "early_stage": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 45
+    },
+    "extreme_stage": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 45
+    },
+    "moderate_stage": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 45
+    }
+  },
+  "total_test_samples": 180
+}
